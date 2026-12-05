@@ -180,7 +180,7 @@ Through this internship project, I gained practical exposure to:
 Cybersecurity Enthusiast | Aspiring Penetration Tester
 
 - **GitHub:** [@Gaurav-26-2005](https://github.com/Gaurav-26-2005)
-- **Repository:** [NetworkWalks Cybersecurity Internship – Week 4](https://github.com/Gaurav-26-2005/NETWORKWALKS-CYBERSECURITY-Week-4-Internship-Final-Week)
+- **Repository:** [NetworkWalks Cybersecurity Internship – Week 4](https://github.com/Gaurav-26-2005/NETWORKWALKS-CYBERSECURITY-Week-4-Internship-Final-Week-)
 
 **Internship:** NetworkWalks Cybersecurity Internship  
 **Project:** Week 4 – Final Week  
